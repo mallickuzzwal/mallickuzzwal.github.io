@@ -14,7 +14,7 @@ const PUBLICATIONS = [
     authors: "U. K. Mallick*, P. Kundu",
     title: "Numerical Analysis of Threats to Rice Production Due to Excess Use of Chemical Fertilizers",
     venue: "Jambura Journal of Biomathematics (JJBM), 7(2): 315–357",
-    doi: "https://doi.org/10.37905/jjbm.v7i2.129",
+    doi: "https://doi.org/10.37905/jjbm.v7i2.86",
     scopus: true
   },
   {
@@ -94,6 +94,7 @@ const PUBLICATIONS = [
     authors: "M. S. Rahman, U. K. Mallick*",
     title: "Mathematical Analysis on the Effects of Microplastic Pollution and Ocean Acidification on Coral Reefs in Aquatic Ecosystem",
     venue: "Jambura Journal of Biomathematics (JJBM), 6(3): 188–199",
+    doi: "https://doi.org/10.37905/jjbm.v6i3.30288",
     citations: 2,
     scopus: true
   },
@@ -228,6 +229,7 @@ const PUBLICATIONS = [
     authors: "M. A. Ullah, P. Kundu, U. K. Mallick*, B. C. Sarker",
     title: "Mathematical Modeling and Analysis on Wheat Yield in Southwestern Coastal Region of Bangladesh",
     venue: "Khulna University Studies, Special Issue: 584–596",
+    url: "https://kus.ku.ac.bd/kustudies/article/view/889",
     citations: 4,
     scopus: false
   },
@@ -287,6 +289,7 @@ const PUBLICATIONS = [
     authors: "U. K. Mallick*, M. H. A. Biswas",
     title: "Optimal Analysis of Unemployment Model Taking Policies to Control",
     venue: "Advanced Modeling and Optimization, 20(1): 303–312",
+    url: "https://camo.ici.ro/journal/vol20/v20a23.pdf",
     citations: 12,
     scopus: false
   },
@@ -310,6 +313,7 @@ const PUBLICATIONS = [
     authors: "M. H. A. Biswas, U. K. Mallick, S. Pervin, A. Islam",
     title: "Curvature Invariants of Spherically Symmetric Schwarzschild Solution without Cosmological Constant",
     venue: "Journal of Applied Sciences Research, 4(1): 16–31",
+    url: "https://www.aensiweb.com/old/jasr/jasr/2008/16-31.pdf",
     scopus: true
   },
 
@@ -385,6 +389,7 @@ const PUBLICATIONS = [
     authors: "M. H. A. Biswas, U. K. Mallick, M. S. Khatun, K. M. Parves",
     title: "Optimal Control Applied to an Economic Model for Reducing Unemployment Problems in Bangladesh (Best Track Paper Award)",
     venue: "Proceedings of IEOM Bangkok, Thailand, pp. 1990–2000",
+    url: "https://ieomsociety.org/ieom2019/papers/467.pdf",
     citations: 1,
     scopus: true
   },
@@ -395,7 +400,8 @@ const PUBLICATIONS = [
     year: 2018,
     authors: "M. H. A. Biswas, U. K. Mallick",
     title: "Advances of HAART to the Immunotherapeutic Treatment of HIV Infection: An Optimal Control Approach",
-    venue: "EuroSciCon Infectious Disease and STD-AIDS, Rome, Italy (Apr 26–27, 2018), p. 69"
+    venue: "EuroSciCon Infectious Disease and STD-AIDS, Rome, Italy (Apr 26–27, 2018), p. 69",
+    url: "https://www.imedpub.com/proceedings/advances-of-haart-to-the-immunotherapeutic-treatment-of-hiv-infection-an-optimal-control-approach-2143.html"
   },
   {
     id: "C02",
