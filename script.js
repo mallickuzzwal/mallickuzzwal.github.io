@@ -562,27 +562,37 @@ function parseHashRoute() {
   return VALID_TABS.includes(cleaned) ? cleaned : "home";
 }
 
+function updateThemeButtonState(toggleBtn, isDark) {
+  if (!toggleBtn) return;
+  const label = isDark ? "Switch to Light Mode" : "Switch to Dark Mode";
+  toggleBtn.setAttribute("title", label);
+  toggleBtn.setAttribute("aria-label", label);
+  toggleBtn.setAttribute("aria-pressed", String(isDark));
+}
+
 function initTheme() {
   const saved = localStorage.getItem("ukm_theme");
   const toggleBtn = document.getElementById("theme-toggle");
-  if (saved === "light") {
-    document.documentElement.removeAttribute("data-theme");
-    if (toggleBtn) toggleBtn.textContent = "🌙";
-  } else {
+  const startDark = saved !== "light";
+
+  if (startDark) {
     document.documentElement.setAttribute("data-theme", "dark");
-    if (toggleBtn) toggleBtn.textContent = "☀️";
+  } else {
+    document.documentElement.removeAttribute("data-theme");
   }
+  updateThemeButtonState(toggleBtn, startDark);
+
   if (toggleBtn) {
     toggleBtn.addEventListener("click", () => {
       const isDark = document.documentElement.getAttribute("data-theme") === "dark";
       if (isDark) {
         document.documentElement.removeAttribute("data-theme");
         localStorage.setItem("ukm_theme", "light");
-        toggleBtn.textContent = "🌙";
+        updateThemeButtonState(toggleBtn, false);
       } else {
         document.documentElement.setAttribute("data-theme", "dark");
         localStorage.setItem("ukm_theme", "dark");
-        toggleBtn.textContent = "☀️";
+        updateThemeButtonState(toggleBtn, true);
       }
     });
   }
